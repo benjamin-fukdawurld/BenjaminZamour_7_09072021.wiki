@@ -63,3 +63,19 @@ Groupomania Social may be inspired by [9GAG](https://9gag.com/) and [reddit](htt
 
 The [9GAG analysis](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/9GAG-Analysis) and the [Reddit analysis](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Reddit-Analysis) is available on the dedicated pages.
 
+Once the analyzes done the project implementation is ready to start.
+
+### The database conception
+
+The database conception is the phase where we identify the entities in the system, their attributes and the relation between different entities.
+
+The complete database model is available on [this page](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Database-Model).
+
+Once the model defined we implemented the database using PostgreSQL and add connection and management to the application
+
+### Defining the server API
+
+The analysis of [9GAG](https://9gag.com/) and [reddit](https://www.reddit.com/) allowed us to identify the desired features and the different routes needed to implement it.
+
+The API design and documentation is documented on the [server API documentation page](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Server-API-Documentation)
+
