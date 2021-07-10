@@ -88,6 +88,4 @@ The application design is available in the [front end documentation](https://git
 
 ### Devops, Docker and testing
 
-```
-This is a work in progress section
-```
+> This section is still in progress 
