@@ -61,6 +61,5 @@ The project logbook is available on [the dedicated page]()
 
 Groupomania Social may be inspired by [9GAG](https://9gag.com/) and [reddit](https://www.reddit.com/).
 
-The [9GAG analysis](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/9GAG-Analysis) is available on this page.
-The [Reddit analysis](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Reddit-Analysis) is available on this page.
+The [9GAG analysis](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/9GAG-Analysis) and the [Reddit analysis](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Reddit-Analysis) is available on the dedicated pages.
 
