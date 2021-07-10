@@ -77,5 +77,17 @@ Once the model defined we implemented the database using PostgreSQL and add conn
 
 The analysis of [9GAG](https://9gag.com/) and [reddit](https://www.reddit.com/) allowed us to identify the desired features and the different routes needed to implement it.
 
-The API design and documentation is documented on the [server API documentation page](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Server-API-Documentation)
+The API design and documentation is documented on the [server API documentation page](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Server-API-Documentation).
 
+### Designing the application
+
+The application will implement a glass inspired design to look modern and fun
+
+The application design is available in the [front end documentation](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Front-End-Documentation).
+
+
+### Devops, Docker and testing
+
+```
+This is a work in progress section
+```
