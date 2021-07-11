@@ -71,7 +71,7 @@ The database conception is the phase where we identify the entities in the syste
 
 The complete database model is available on [this page](https://github.com/benjamin-fukdawurld/BenjaminZamour_7_09072021/wiki/Database-Model).
 
-Once the model defined we implemented the database using PostgreSQL and add connection and management to the application
+Once the model defined we implemented the database using MySQL and add connection and management to the application
 
 ### Defining the server API
 
