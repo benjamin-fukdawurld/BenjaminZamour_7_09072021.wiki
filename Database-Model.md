@@ -22,6 +22,8 @@ A user may also provide additional information such as:
 * biography
 * department
 
+A user also has a priviledge level. The priviledge default value is zero and only administrators can affect priviledge value
+
 A user may publish several post but every post belong to only one user.
 
 A user may comment several post, each comment belong to only one user and one post.
@@ -58,4 +60,4 @@ If a user has already voted for a comment or a post he can change the value of h
 
 This schema is non agnostic to avoid dependance with any database system.
 
-The project uses a relational database system (PostgreSQL) so the field will use SQL data types but the schema does take this in consideration
+The project uses a relational database system (MySQL) so the field will use SQL data types but the schema does take this in consideration
