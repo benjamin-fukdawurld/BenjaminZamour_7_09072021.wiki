@@ -6,12 +6,25 @@ The serveur API must allow the frontend application to interact with the data us
 
 The server API will provide the following modules:
 
+* Department
 * User
 * Admin
 * Post
 
 These modules will expose the routes for data interaction.
 Each module will be described in the following sections.
+
+## The department module
+
+### Get departments
+
+### Get department
+
+### Add department
+
+### Update department
+
+### Delete department
 
 ## The user module
 
@@ -64,9 +77,15 @@ The profile edition procedure is accessible using a put request whith the root r
 ### Get latest posts
 
 ### Get post
+
 ### Create post
-### Edit post
+
+### Edit post
+
 ### Delete post
+
 ### Upvote post
+
 ### Comment post
+
 ### Upvote comment
